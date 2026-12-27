@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<style>.w{fill:#e8fbff;fill-opacity:.75;stroke:#111;stroke-width:3;transform-origin:100px 90px;animation:f .12s linear infinite alternate}.r{animation-name:g}@keyframes f{to{transform:rotate(22deg)}}@keyframes g{to{transform:rotate(-22deg)}}</style>
+<path class="w" d="M95 90Q20 20 8 65Q20 110 95 100Z"/><path class="w r" d="M105 90Q180 20 192 65Q180 110 105 100Z"/>
+<path d="M80 100L45 125L35 160M82 118L60 150L65 180M120 100L155 125L165 160M118 118L140 150L135 180M90 45L70 18M110 45L130 18" fill="none" stroke="#ffbc12" stroke-width="6"/>
+<g fill="#ffbc12" stroke="#111" stroke-width="5"><ellipse cx="100" cy="142" rx="34" ry="48"/><circle cx="100" cy="86" r="30"/><circle cx="100" cy="52" r="22"/></g>
+<path d="M69 128h62M68 150h64M78 172h44" stroke="#111" stroke-width="11"/><circle cx="90" cy="48" r="7" fill="#ff2a2a"/><circle cx="110" cy="48" r="7" fill="#ff2a2a"/>
+</svg>
